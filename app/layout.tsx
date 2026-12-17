@@ -14,8 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ninbato - Privacy Policy",
-  description: "Privacy policy for Ninbato, a zero-pressure Japanese listening game.",
+  metadataBase: new URL("https://ninbato-web.vercel.app"),
+  title: "忍者信鴿 Ninbato",
+  description: "忍者信鴿（Ninbato）是 PTalk 的日文學習 App。",
 };
 
 export default function RootLayout({

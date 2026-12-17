@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "隱私權政策 - 忍者鴿 Ninbato",
+  title: "隱私權政策 - 忍者信鴿 Ninbato",
+  description:
+    "忍者信鴿（Ninbato）App 的隱私權政策：說明資料收集、第三方服務、資料儲存與聯絡方式。",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {
