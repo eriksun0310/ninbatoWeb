@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "隱私權政策 - 忍者信鴿 Ninbato",
   description:
-    "忍者信鴿（Ninbato）App 的隱私權政策：說明資料收集、第三方服務、資料儲存與聯絡方式。",
+    "忍者信鴿（Ninbato）App 的隱私權政策：說明資料收集、廣告與分析服務、您的選擇、資料儲存與聯絡方式。",
   alternates: { canonical: "/privacy" },
 };
 
@@ -15,33 +15,78 @@ export default function PrivacyPage() {
           隱私權政策
         </h1>
         <p className="mb-8 text-sm text-foreground/60">
-          最後更新日期：2026 年 6 月
+          最後更新日期：2026 年 12 月 17 日
         </p>
 
         <p className="mb-6 leading-relaxed">
-          歡迎使用<strong>忍者鴿（Ninbato / にんばと）</strong>
+          歡迎使用<strong>忍者信鴿（Ninbato / にんばと）</strong>
           ！本隱私權政策說明我們如何處理您在使用本 App
           時的資料。我們非常重視您的隱私。
         </p>
 
         <Section title="一、我們收集什麼資料">
           <p>
-            簡單來說：<strong>我們基本上不收集任何個人資料。</strong>
+            本 App 沒有帳號系統，不需要註冊，也不要求您提供姓名、信箱或電話。您的學習進度與設定儲存在您的裝置上，我們不提供雲端同步。
           </p>
-          <p>
-            您的遊戲進度與設定全部儲存在您的裝置本機（SQLite），不會上傳至任何伺服器。我們沒有帳號系統，也不要求您提供姓名、信箱、電話或任何個人識別資訊。
-          </p>
+          <p>為了顯示廣告、改善內容與處理問題，以下資料會傳送到裝置之外：</p>
+          <ul className="ml-4 list-disc space-y-1">
+            <li>
+              <strong>使用情況</strong>
+              ：例如開啟的畫面、選擇的級數、關卡的開始與完成、重聽、設定變更、購買流程與廣告解鎖，以及裝置型號、作業系統、App
+              版本、語言和大略的所在地區。
+            </li>
+            <li>
+              <strong>廣告資料</strong>
+              ：例如廣告識別碼、IP 位址、裝置資訊，以及廣告的曝光與點擊。
+            </li>
+            <li>
+              <strong>題目回報</strong>
+              ：只有在您送出回報時才會傳送，包括回報原因、您填寫的說明、題目內容、裝置型號、作業系統與
+              App 版本，以及一組 App 隨機產生的識別碼（不是手機的硬體編號，重新安裝後會重設），用來讓您查看自己的回報紀錄。請不要在說明中填寫個人資料。
+            </li>
+            <li>
+              <strong>購買資料</strong>
+              ：購買項目與交易識別碼，用來確認與恢復購買。付款由 Apple 或 Google
+              處理，我們不會取得您的信用卡資料。
+            </li>
+          </ul>
         </Section>
 
         <Section title="二、第三方服務">
-          <p>本 App 使用以下第三方服務：</p>
+          <p>本 App 使用以下第三方服務，它們會依各自的隱私權政策處理資料：</p>
           <ul className="ml-4 list-disc space-y-1">
+            <li>
+              <strong>Google AdMob</strong>
+              （廣告）— 顯示橫幅廣告，以及您選擇觀看的獎勵廣告。Google
+              可能使用廣告識別碼等資料來提供個人化廣告、限制廣告次數並評估成效。詳情請參閱{" "}
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary underline hover:text-primary/80"
+              >
+                Google 如何使用合作夥伴網站或應用程式的資料
+              </a>
+              。
+            </li>
+            <li>
+              <strong>Google Firebase Analytics</strong>
+              （使用分析）— 統計功能的使用情況，協助我們改善內容。詳情請參閱{" "}
+              <a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary underline hover:text-primary/80"
+              >
+                Google 隱私權政策
+              </a>
+              。
+            </li>
             <li>
               <strong>RevenueCat</strong>
               （內購管理）—
-              用於處理應用程式內購買交易。RevenueCat
-              會接收由 Apple 或 Google
-              提供的匿名交易識別碼，不會收到您的個人資訊。詳情請參閱{" "}
+              驗證與恢復應用程式內購買。RevenueCat
+              會接收匿名的使用者識別碼、交易資料與裝置基本資訊。詳情請參閱{" "}
               <a
                 href="https://www.revenuecat.com/privacy/"
                 target="_blank"
@@ -54,26 +99,37 @@ export default function PrivacyPage() {
             </li>
           </ul>
           <p>
-            本 App 不使用廣告追蹤、不嵌入 Analytics
-            分析工具。所有音檔皆預先生成並隨 App
-            安裝包提供，不會即時呼叫任何外部 API。
+            本 App 也會連線到我們使用的伺服器與雲端儲存服務，用來下載音檔、檢查更新，以及接收您送出的題目回報。連線時，伺服器會收到您的
+            IP 位址等必要的連線資訊。
           </p>
         </Section>
 
-        <Section title="三、我們不做的事">
+        <Section title="三、廣告與您的選擇">
           <ul className="ml-4 list-disc space-y-1">
-            <li>不出售您的資料</li>
-            <li>不將資料分享給第三方</li>
-            <li>不追蹤您的地理位置</li>
-            <li>不收集您的姓名、信箱或電話號碼</li>
-            <li>不進行廣告投放或行為追蹤</li>
+            <li>
+              <strong>iPhone / iPad</strong>
+              ：App
+              會先詢問是否允許追蹤。您可以選擇不允許，之後也能在「設定 → 隱私權與安全性 →
+              追蹤」中更改。不允許時，廣告服務無法取得您的廣告識別碼（IDFA），但仍會顯示廣告。
+            </li>
+            <li>
+              <strong>Android</strong>
+              ：您可以在系統設定的「廣告」中刪除或重設廣告 ID。
+            </li>
+            <li>購買某個級數或全部解鎖後，對應的內容就不會再顯示橫幅廣告。</li>
           </ul>
+          <p>
+            我們不會出售您的資料，也不會要求定位權限。除了本政策說明的服務與法律要求外，我們不會將您的資料提供給其他人。
+          </p>
         </Section>
 
-        <Section title="四、資料儲存">
+        <Section title="四、資料儲存與刪除">
           <p>
-            所有資料皆儲存在您的裝置本機，無雲端同步功能。刪除 App
-            即可移除所有相關資料。
+            學習進度與設定儲存在您的裝置上，刪除 App 即可移除。
+          </p>
+          <p>
+            題目回報儲存在我們的伺服器；使用分析、廣告與購買資料則由上述服務依其政策保存。刪除
+            App 不會自動刪除這些資料。如果您想查詢或刪除題目回報，請透過下方的信箱聯絡我們，並附上回報的大約時間與內容，方便我們找到紀錄。
           </p>
         </Section>
 
